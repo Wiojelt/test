@@ -1,21 +1,75 @@
 [
-    {
-        "name": "TR Sesli Kitap",
-        "internalName": "TRSesliKitap",
-        "version": 1,
-        "tvTypes": [
-            "AudioBook",
-            "Podcast"
-        ],
-        "lang": "tr",
-        "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
-        "description": "TR Sesli Kitap · Türkçe sesli kitaplar, romanlar, klasik eserler ve radyo tiyatrosu arşivi.",
-        "authors": [
-            "Wiojelt"
-        ],
-        "status": 1,
-        "fileSize": 102813,
-        "fileHash": "sha256-c041f54f294db566c2d9401289ae1aa38812dc08988aabdb583891aceb004017",
-        "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/TRSesliKitap.cs3"
-    }
+  {
+    "name": "TR Sesli Kitap",
+    "internalName": "TRSesliKitap",
+    "version": 1,
+    "tvTypes": [
+      "AudioBook",
+      "Podcast"
+    ],
+    "lang": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
+    "description": "TR Sesli Kitap · Türkçe sesli kitaplar, romanlar, klasik eserler ve radyo tiyatrosu arşivi.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "status": 1,
+    "fileSize": 102813,
+    "fileHash": "sha256-c041f54f294db566c2d9401289ae1aa38812dc08988aabdb583891aceb004017",
+    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/TRSesliKitap.cs3?v=c041f54f294d"
+  },
+  {
+    "name": "ZLive Spor",
+    "internalName": "ZLive",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "lang": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/zlive.png",
+    "description": "ZLive Spor · Canlı spor ve dünya kanalları (beIN Sports, TRT, Sky Sports, DAZN).",
+    "authors": [
+      "Wiojelt"
+    ],
+    "status": 1,
+    "fileSize": 155998,
+    "fileHash": "sha256-8c16b26fdfd602f26b559f4ea62d3a30e80cd6aefaf937a593008eeaccb0c3cc",
+    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/ZLive.cs3?v=8c16b26fdfd6"
+  },
+  {
+    "name": "Matchora Live",
+    "internalName": "Matchora",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "lang": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/matchora.png",
+    "description": "Matchora Live · Canlı spor karşılaşmaları ve uluslararası spor kanalları (beIN, S Sport, Sky, Canal+).",
+    "authors": [
+      "Wiojelt"
+    ],
+    "status": 1,
+    "fileSize": 157456,
+    "fileHash": "sha256-0d13aa9b19f8adb67e5cced391a3d56af37b68c80a7cf6b151ee0ee8d0bf3499",
+    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/Matchora.cs3?v=0d13aa9b19f8"
+  },
+  {
+    "name": "OnDemand TV",
+    "internalName": "OnDemand",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "lang": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ondemand.png",
+    "description": "OnDemand TV · 500+ canlı spor ve uluslararası TV kanalı (beIN, Sky, DAZN, ESPN).",
+    "authors": [
+      "Wiojelt"
+    ],
+    "status": 1,
+    "fileSize": 156680,
+    "fileHash": "sha256-1c33d5cb777c69ed088fb62175ea9fc753f8313e3564eed69e82f0a472ebabce",
+    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/OnDemand.cs3?v=1c33d5cb777c"
+  }
 ]
